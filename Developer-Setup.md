@@ -10,3 +10,6 @@ If you want to setup PwnPi, keeping the web UI easy to modify, follow these inst
 Congratulations! You're ready to move on to the [usage page](https://github.com/lavafroth/pwnpi-amora/wiki/Usage).
 
 > Note: The board auto-reloads after every copy action finishes. Don't worry, your device isn't broken.
+
+If these instructions seem overwhelming, this video guide might help you out:
+[![Video Thumbnail](https://thumbnails.odycdn.com/optimize/s:720:400/quality:85/plain/https://thumbs.odycdn.com/782a20086911e18bedf17c8651b84c07.webp)](https://odysee.com/@lavafroth:d/amora_setup_guide:8)
