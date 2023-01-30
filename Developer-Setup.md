@@ -7,4 +7,6 @@ If you want to setup PwnPi, keeping the web UI easy to modify, follow these inst
 - Extract `adafruit_hid`, `adafruit_httpserver`, `asyncio` and `adafruit_ticks.mpy` from the zip file to the `lib` directory of the `CIRCUITPY` drive.
 - Copy all the files from the `amora` directory to the root of the drive.
 
+Congratulations! You're ready to move on to the [usage page](https://github.com/lavafroth/pwnpi-amora/wiki/Usage).
+
 > Note: The board auto-reloads after every copy action finishes. Don't worry, your device isn't broken.
