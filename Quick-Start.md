@@ -2,5 +2,8 @@ To get PwnPi up and running without a lot of hassle, follow these simple instruc
 
 - Download the UF2 image from the [latest release](https://github.com/lavafroth/pwnpi-amora/releases/latest).
 - Plug in your Raspberry Pi Pico W while pressing the `BOOTSEL` button. Once plugged in, it should be visible as a USB drive.
+- Drag and drop the downloaded UF2 image to this newly visible drive.
+
+> Note: The board auto-reloads after every copy action finishes. Don't worry, your device isn't broken.
 
 Now you can move on to the [usage page](https://github.com/lavafroth/pwnpi-amora/wiki/Usage).
