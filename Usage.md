@@ -21,4 +21,8 @@ The editor pane is where you can edit a selected payload file. Any edit that you
 Click on the play icon to run the current working script.
 
 If you're in a hurry, you can type your script into the editor without selecting a file and hit play to run it. 
-If you would like to save this script to a file, click on the top filename bar with the "new file" placeholder text, enter a new name and **hit enter**.
+If you would now like to save this script to a file, click on the top filename bar with the "new file" placeholder text, enter a new name and **hit enter**.
+
+The bottom pane is for logs and warnings.
+Use of `PRINT` statements will result in `info` logs.
+Use of unknown keys will emit `warning` logs.
