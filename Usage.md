@@ -2,7 +2,10 @@ Once the Raspberry Pi Pico W board is setup either using the binary release or d
 
 ### Connecting to the Pi
 
-Connect to the newly spawned WiFi network. Default credentials are `amora`:`pwnpiamora`. If you wish to change the credentials, consult the [FAQ](https://github.com/lavafroth/pwnpi-amora/wiki/FAQ).
+Connect to the newly spawned WiFi network. Default credentials are
+`amora`:`pwnpiamora`. If you wish to change the credentials, modify the
+WiFi SSID and password in the `settings.toml` file present in the root of
+the `CIRCUITPY` drive.
 
 ### Using the Web Editor
 
