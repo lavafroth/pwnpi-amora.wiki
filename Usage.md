@@ -21,7 +21,7 @@ Clicking on an entry from this list will mark it as the current working script. 
 
 A payload file can be deleted by clicking the cross icon next to it.
 
-![Delete Button Preview](entry.gif)
+![Delete Button Preview](delete.gif)
 
 To create a new payload, click on the plus icon. You will need to supply a new filename and **hit enter**. This will create a new empty file.
 
