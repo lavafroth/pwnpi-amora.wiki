@@ -13,9 +13,15 @@ Once you are connected to the Pi, visit [192.168.4.1](http://192.168.4.1) and yo
 
 The folder icon can be used to collapse or expand the left pane with the payload list.
 
+![Sidebar Preview](sidebar.gif)
+
 Clicking on an entry from this list will mark it as the current working script. Its contents will be loaded in the right editor pane.
 
+![Sidebar Entry Preview](entry.gif)
+
 A payload file can be deleted by clicking the cross icon next to it.
+
+![Delete Button Preview](entry.gif)
 
 To create a new payload, click on the plus icon. You will need to supply a new filename and **hit enter**. This will create a new empty file.
 
