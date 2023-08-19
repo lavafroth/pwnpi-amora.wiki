@@ -8,6 +8,11 @@ For building the project from source or further hacking on it, check out the [de
 - Plug in your Raspberry Pi Pico W while pressing the `BOOTSEL` button. Once plugged in, it should be visible as a USB drive.
 - Drag and drop the downloaded UF2 image to this newly visible drive.
 
+> [!IMPORTANT]
+> This software is currently in a **beta** state. It can break things, and it doesn't yet have a polished, _foolproof_ UX.
+>
+> Contributions are welcome!
+
 > [!NOTE]
 > The board auto-reloads after every copy action finishes. Don't worry, your device isn't broken.
 
